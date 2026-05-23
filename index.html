@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>De a Caballo · Tienda Online</title>
+  <meta name="description" content="Tienda De a Caballo: productos rurales con compra directa por WhatsApp." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <button class="brand" id="brandAccess" aria-label="Logo de la tienda">
+        <span class="brand-mark">D</span>
+        <span class="brand-text">De a Caballo</span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#productos">Productos</a>
+        <a href="#como-comprar">Cómo comprar</a>
+        <a href="#contacto">Contacto</a>
+        <a id="navInstagram" href="https://www.instagram.com/tiendadeacaballo" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">De a Caballo</p>
+        <h1>Productos de campo listos para comprar por WhatsApp.</h1>
+        <p class="hero-text">
+          Una tienda simple, clara y pensada para vender productos rurales. Cargá el catálogo desde el panel oculto y tus clientes compran directo por WhatsApp.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#productos">Ver productos</a>
+          <a class="btn btn-secondary" id="heroWhatsapp" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="floating-badge">Compra directa</div>
+        <h2>Catálogo rápido</h2>
+        <p>Fotos, precios, descripción y botón de compra para cada producto.</p>
+        <div class="mini-list">
+          <span>✔ Stock visible</span>
+          <span>✔ Mensaje automático</span>
+          <span>✔ Panel oculto</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="productos">
+      <div class="section-heading">
+        <p class="eyebrow">Catálogo</p>
+        <h2>Productos destacados</h2>
+        <p>Elegí un producto y tocá comprar para coordinar por WhatsApp.</p>
+      </div>
+
+      <div class="toolbar">
+        <input id="searchInput" type="search" placeholder="Buscar producto..." aria-label="Buscar producto" />
+        <select id="categoryFilter" aria-label="Filtrar por categoría">
+          <option value="todos">Todas las categorías</option>
+        </select>
+      </div>
+
+      <div id="productsGrid" class="products-grid"></div>
+      <div id="emptyState" class="empty-state hidden">
+        <h3>No hay productos para mostrar</h3>
+        <p>Entrá al dashboard oculto desde el logo y cargá tus primeros productos.</p>
+      </div>
+    </section>
+
+    <section class="section split container" id="como-comprar">
+      <div>
+        <p class="eyebrow">Simple y rápido</p>
+        <h2>¿Cómo comprar?</h2>
+      </div>
+      <div class="steps">
+        <article>
+          <span>1</span>
+          <h3>Elegís el producto</h3>
+          <p>Buscá en el catálogo y revisá precio, descripción y disponibilidad.</p>
+        </article>
+        <article>
+          <span>2</span>
+          <h3>Tocás comprar</h3>
+          <p>Se abre WhatsApp con el producto seleccionado y el mensaje listo.</p>
+        </article>
+        <article>
+          <span>3</span>
+          <h3>Coordinás entrega</h3>
+          <p>Terminás la compra, medio de pago y envío directamente por chat.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact container" id="contacto">
+      <div>
+        <p class="eyebrow">Contacto</p>
+        <h2>¿Tenés dudas?</h2>
+        <p>Escribinos y te respondemos para ayudarte con tu compra.</p>
+      </div>
+      <a class="btn btn-primary" id="contactWhatsapp" href="#" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> De a Caballo</span>
+      <a id="footerInstagram" href="https://www.instagram.com/tiendadeacaballo" target="_blank" rel="noopener">Instagram @tiendadeacaballo</a>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast hidden">Acceso oculto desbloqueado</div>
+
+  <script src="app.js"></script>
+</body>
+</html>

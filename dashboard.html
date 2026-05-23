@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard · De a Caballo</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dashboard-body">
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="Volver a la tienda">
+        <span class="brand-mark">D</span>
+        <span class="brand-text">Dashboard</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">Ver tienda</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="dashboard container">
+    <section class="dashboard-hero">
+      <div>
+        <p class="eyebrow">Panel oculto</p>
+        <h1>Administrar productos</h1>
+        <p>Cargá nombre, precio, categoría, imagen y estado. Los cambios se guardan en este navegador.</p>
+      </div>
+      <button class="btn btn-secondary" id="resetDemo">Restaurar demo</button>
+    </section>
+
+    <section class="admin-grid">
+      <form id="productForm" class="admin-card">
+        <h2 id="formTitle">Nuevo producto</h2>
+        <input type="hidden" id="productId" />
+
+        <label>
+          Nombre del producto
+          <input id="productName" type="text" placeholder="Ej: Mate camionero" required />
+        </label>
+
+        <label>
+          Precio
+          <input id="productPrice" type="number" min="0" step="1" placeholder="Ej: 35000" required />
+        </label>
+
+        <label>
+          Categoría
+          <input id="productCategory" type="text" placeholder="Ej: Mates, Bombillas, Accesorios" required />
+        </label>
+
+        <label>
+          URL de imagen
+          <input id="productImage" type="url" placeholder="https://..." />
+        </label>
+
+        <label>
+          Descripción breve
+          <textarea id="productDescription" rows="4" placeholder="Detalle corto para vender mejor el producto."></textarea>
+        </label>
+
+        <label class="check-row">
+          <input id="productAvailable" type="checkbox" checked />
+          <span>Producto disponible</span>
+        </label>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Guardar producto</button>
+          <button class="btn btn-secondary" type="button" id="cancelEdit">Cancelar</button>
+        </div>
+      </form>
+
+      <section class="admin-card">
+        <h2>Configuración</h2>
+        <label>
+          WhatsApp de ventas
+          <input id="storeWhatsapp" type="tel" placeholder="Ej: 5492241558586" />
+        </label>
+        <p class="help-text">Usá código país + característica + número, sin espacios ni signos. Ej: 5492241558586.</p>
+
+        <label>
+          Nombre de la tienda
+          <input id="storeName" type="text" placeholder="Ej: De a Caballo" />
+        </label>
+
+        <label>
+          Instagram
+          <input id="storeInstagram" type="url" placeholder="https://www.instagram.com/tiendadeacaballo" />
+        </label>
+
+        <button class="btn btn-primary full" id="saveSettings">Guardar configuración</button>
+
+        <div class="divider"></div>
+
+        <h3>Exportar / importar productos</h3>
+        <div class="form-actions">
+          <button class="btn btn-secondary" id="exportData" type="button">Exportar JSON</button>
+          <label class="btn btn-secondary file-label">
+            Importar JSON
+            <input id="importData" type="file" accept="application/json" />
+          </label>
+        </div>
+      </section>
+    </section>
+
+    <section class="admin-card">
+      <div class="list-heading">
+        <h2>Productos cargados</h2>
+        <span id="productCount">0 productos</span>
+      </div>
+      <div id="adminProductsList" class="admin-products-list"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden">Guardado</div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
